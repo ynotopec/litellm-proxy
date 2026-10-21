@@ -3,6 +3,13 @@
 .env.*
 !.env.example
 
+# Python (toujours : un .pyc peut apparaître par un import indirect)
+__pycache__/
+*.py[cod]
+
+# Node.js
+node_modules/
+
 # OS
 .DS_Store
 Thumbs.db
